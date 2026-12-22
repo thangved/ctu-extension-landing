@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.4.2](https://github.com/thangved/ctu-extension-landing/compare/v1.4.1...v1.4.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update dependency sass to v2 ([a84ac9f](https://github.com/thangved/ctu-extension-landing/commit/a84ac9fd220b161e4be1c1bf4b6779dec5776a70))
+* **deps:** update dependency vite to v8 ([63cc290](https://github.com/thangved/ctu-extension-landing/commit/63cc2905830aef243f7ec95cd566584e9e9bab0a))
+* **deps:** update dependency vite-plugin-svgr to v5 ([ee11a0d](https://github.com/thangved/ctu-extension-landing/commit/ee11a0d3224e80cc9d4d0d997950b926ece6ec8c))
+* **deps:** update dependency vite-plugin-svgr to v5 ([8248cf9](https://github.com/thangved/ctu-extension-landing/commit/8248cf9b2c0774a8c7987659c74f7dc3b3bccf60))
+* **deps:** update dependency vite-tsconfig-paths to v6 ([e3e1805](https://github.com/thangved/ctu-extension-landing/commit/e3e1805e0d63e05082761b170cc1f6bf75650b61))
+* **deps:** update react monorepo to v19 ([6a256f2](https://github.com/thangved/ctu-extension-landing/commit/6a256f24aae72c88d69fe088243212e23f5b69ce))
+
 ## [1.4.1](https://github.com/thangved/ctu-extension-landing/compare/v1.4.0...v1.4.1) (2026-07-30)
 
 

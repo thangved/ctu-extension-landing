@@ -2,25 +2,23 @@
 
 ## [1.4.2](https://github.com/thangved/ctu-extension-landing/compare/v1.4.1...v1.4.2) (2026-12-22)
 
-
 ### Bug Fixes
 
-* **deps:** update dependency sass to v2 ([a84ac9f](https://github.com/thangved/ctu-extension-landing/commit/a84ac9fd220b161e4be1c1bf4b6779dec5776a70))
-* **deps:** update dependency vite to v8 ([63cc290](https://github.com/thangved/ctu-extension-landing/commit/63cc2905830aef243f7ec95cd566584e9e9bab0a))
-* **deps:** update dependency vite-plugin-svgr to v5 ([ee11a0d](https://github.com/thangved/ctu-extension-landing/commit/ee11a0d3224e80cc9d4d0d997950b926ece6ec8c))
-* **deps:** update dependency vite-plugin-svgr to v5 ([8248cf9](https://github.com/thangved/ctu-extension-landing/commit/8248cf9b2c0774a8c7987659c74f7dc3b3bccf60))
-* **deps:** update dependency vite-tsconfig-paths to v6 ([e3e1805](https://github.com/thangved/ctu-extension-landing/commit/e3e1805e0d63e05082761b170cc1f6bf75650b61))
-* **deps:** update react monorepo to v19 ([6a256f2](https://github.com/thangved/ctu-extension-landing/commit/6a256f24aae72c88d69fe088243212e23f5b69ce))
+- **deps:** update dependency sass to v2 ([a84ac9f](https://github.com/thangved/ctu-extension-landing/commit/a84ac9fd220b161e4be1c1bf4b6779dec5776a70))
+- **deps:** update dependency vite to v8 ([63cc290](https://github.com/thangved/ctu-extension-landing/commit/63cc2905830aef243f7ec95cd566584e9e9bab0a))
+- **deps:** update dependency vite-plugin-svgr to v5 ([ee11a0d](https://github.com/thangved/ctu-extension-landing/commit/ee11a0d3224e80cc9d4d0d997950b926ece6ec8c))
+- **deps:** update dependency vite-plugin-svgr to v5 ([8248cf9](https://github.com/thangved/ctu-extension-landing/commit/8248cf9b2c0774a8c7987659c74f7dc3b3bccf60))
+- **deps:** update dependency vite-tsconfig-paths to v6 ([e3e1805](https://github.com/thangved/ctu-extension-landing/commit/e3e1805e0d63e05082761b170cc1f6bf75650b61))
+- **deps:** update react monorepo to v19 ([6a256f2](https://github.com/thangved/ctu-extension-landing/commit/6a256f24aae72c88d69fe088243212e23f5b69ce))
 
 ## [1.4.1](https://github.com/thangved/ctu-extension-landing/compare/v1.4.0...v1.4.1) (2026-07-30)
 
-
 ### Bug Fixes
 
-* **deps:** update dependency @vitejs/plugin-react-swc to v4 ([0030fa5](https://github.com/thangved/ctu-extension-landing/commit/0030fa53da49d3c3a4b0ea4aee57ee14162c96ea))
-* **deps:** update dependency @vitejs/plugin-react-swc to v4 ([2da7054](https://github.com/thangved/ctu-extension-landing/commit/2da7054a734868e91f3045b7379d8b3080b8c3c7))
-* **deps:** update dependency react-player to v3 ([4d367b0](https://github.com/thangved/ctu-extension-landing/commit/4d367b0f7b294e79e017349a41408078c3bdec66))
-* **deps:** update dependency react-player to v3 ([0d4b445](https://github.com/thangved/ctu-extension-landing/commit/0d4b44563dcb7072dbca26399a691f5206b646e6))
+- **deps:** update dependency @vitejs/plugin-react-swc to v4 ([0030fa5](https://github.com/thangved/ctu-extension-landing/commit/0030fa53da49d3c3a4b0ea4aee57ee14162c96ea))
+- **deps:** update dependency @vitejs/plugin-react-swc to v4 ([2da7054](https://github.com/thangved/ctu-extension-landing/commit/2da7054a734868e91f3045b7379d8b3080b8c3c7))
+- **deps:** update dependency react-player to v3 ([4d367b0](https://github.com/thangved/ctu-extension-landing/commit/4d367b0f7b294e79e017349a41408078c3bdec66))
+- **deps:** update dependency react-player to v3 ([0d4b445](https://github.com/thangved/ctu-extension-landing/commit/0d4b44563dcb7072dbca26399a691f5206b646e6))
 
 ## [1.4.0](https://github.com/thangved/ctu-extension-landing/compare/v1.3.0...v1.4.0) (2025-03-01)
 

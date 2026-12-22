@@ -13,7 +13,7 @@
     "react-ga": "^3.3.1",
     "react-player": "^3.4.0",
     "react-router-dom": "^5.1.2",
-    "sass": "^1.49.7",
+    "sass": "^2.0.0",
     "vite": "^6.0.0",
     "vite-plugin-svgr": "^4.2.0",
     "vite-tsconfig-paths": "^5.0.0"
